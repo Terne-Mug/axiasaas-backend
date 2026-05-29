@@ -1,0 +1,31 @@
+{
+  "name": "axia_saas",
+  "version": "1.0.0",
+  "description": "Axia Interpreter SaaS — CRA tax tracking + booking platform",
+  "main": "test-server.js",
+  "scripts": {
+    "start": "node test-server.js",
+    "dev": "nodemon test-server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.106.2",
+    "bullmq": "^5.77.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "helmet": "^8.2.0",
+    "ioredis": "^5.11.0",
+    "nodemailer": "^8.0.10",
+    "pdfkit": "^0.18.0",
+    "resend": "^6.12.4",
+    "stripe": "^22.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.0",
+    "nodemon": "^3.1.14"
+  }
+}
